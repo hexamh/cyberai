@@ -9,11 +9,13 @@
 	"observability": {
 		"enabled": true
 	},
-    "d1_databases": [
+	"ai": {
+    "binding": "AI"
+  },
+    "kv_namespaces": [
     {
-      "binding": "DB",
-      "database_name": "cyberai",
-      "database_id": "3f72b578-a57d-4262-88f1-58e5bc1b4ba4"
+      "binding": "KV",
+      "id": "<BINDING_ID>"
     }
   ]
 }
